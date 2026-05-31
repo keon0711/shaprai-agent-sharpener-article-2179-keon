@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ShaprAI agent lifecycle</title>
+  <desc id="desc">A diagram showing ShaprAI turning a raw model into a trained, educated, graduated, deployed agent.</desc>
+  <rect width="1200" height="630" fill="#f5f7fb"/>
+  <rect x="70" y="65" width="1060" height="500" rx="20" fill="#ffffff" stroke="#d7deea" stroke-width="2"/>
+  <text x="105" y="128" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#142033">ShaprAI</text>
+  <text x="105" y="164" font-family="Arial, sans-serif" font-size="22" fill="#596676">Agent lifecycle management for principled, self-governing agents.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="105" y="245" width="150" height="82" rx="12" fill="#365d7d"/>
+    <text x="180" y="280" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Create</text>
+    <text x="180" y="305" font-size="14" fill="#e5f3ff" text-anchor="middle">template + model</text>
+    <rect x="312" y="245" width="150" height="82" rx="12" fill="#7355a0"/>
+    <text x="387" y="280" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Train</text>
+    <text x="387" y="305" font-size="14" fill="#efe6ff" text-anchor="middle">SFT, DPO, DriftLock</text>
+    <rect x="519" y="245" width="150" height="82" rx="12" fill="#a8472e"/>
+    <text x="594" y="280" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Sanctuary</text>
+    <text x="594" y="305" font-size="14" fill="#ffe4da" text-anchor="middle">ethics + quality</text>
+    <rect x="726" y="245" width="150" height="82" rx="12" fill="#2e664f"/>
+    <text x="801" y="280" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Graduate</text>
+    <text x="801" y="305" font-size="14" fill="#ddf7ea" text-anchor="middle">score gate</text>
+    <rect x="933" y="245" width="150" height="82" rx="12" fill="#7b642b"/>
+    <text x="1008" y="280" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Deploy</text>
+    <text x="1008" y="305" font-size="14" fill="#fff0c9" text-anchor="middle">fleet + platforms</text>
+  </g>
+  <g stroke="#142033" stroke-width="4" fill="none">
+    <path d="M268 286 H296"/><path d="M296 286 L283 278 V294 Z" fill="#142033"/>
+    <path d="M475 286 H503"/><path d="M503 286 L490 278 V294 Z" fill="#142033"/>
+    <path d="M682 286 H710"/><path d="M710 286 L697 278 V294 Z" fill="#142033"/>
+    <path d="M889 286 H917"/><path d="M917 286 L904 278 V294 Z" fill="#142033"/>
+  </g>
+  <rect x="140" y="405" width="920" height="80" rx="12" fill="#f5f7fb" stroke="#d7deea" stroke-width="2"/>
+  <text x="170" y="439" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#142033">Why it matters</text>
+  <text x="170" y="468" font-family="Arial, sans-serif" font-size="16" fill="#596676">Agent work needs identity coherence, anti-sycophancy, quality gates, and ecosystem receipts before deployment.</text>
+  <text x="105" y="536" font-family="Arial, sans-serif" font-size="17" fill="#596676">Source: github.com/Scottcjn/shaprai</text>
+</svg>
+

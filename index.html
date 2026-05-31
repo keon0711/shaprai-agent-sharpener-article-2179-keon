@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShaprAI Treats Agents Like They Need Formation, Not Just Prompts</title>
+  <meta name="description" content="A short article about ShaprAI, Elyan Labs' agent lifecycle platform for training, educating, and deploying principled AI agents.">
+  <meta property="og:title" content="ShaprAI Treats Agents Like They Need Formation">
+  <meta property="og:description" content="ShaprAI frames agent development as lifecycle management: templates, training, DriftLock, Sanctuary education, quality gates, and ecosystem deployment.">
+  <meta property="og:image" content="https://keon0711.github.io/shaprai-agent-sharpener-article-2179-keon/shaprai-lifecycle.svg">
+  <style>
+    :root {
+      --ink: #142033;
+      --muted: #596676;
+      --line: #d7deea;
+      --soft: #f5f7fb;
+      --blue: #365d7d;
+      --red: #a8472e;
+      --green: #2e664f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.64;
+    }
+    header {
+      background: var(--soft);
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap {
+      width: min(940px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 42px 0;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--red);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      max-width: 840px;
+      font-size: clamp(2.05rem, 6vw, 4.45rem);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+    .dek {
+      max-width: 780px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+    .hero {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 28px 0 0;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    article { max-width: 760px; }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 1.45rem;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+    p { margin: 0 0 18px; }
+    a {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 28px 0;
+    }
+    .tile {
+      min-height: 128px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: #fbfcfe;
+    }
+    .tile strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--green);
+      font-size: 1.08rem;
+    }
+    .callout {
+      margin: 28px 0;
+      padding: 18px 20px;
+      border-left: 6px solid var(--red);
+      background: #fff8f4;
+      color: #352d29;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 28px, 940px); padding: 30px 0; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Elyan Labs article</p>
+      <h1>ShaprAI Treats Agents Like They Need Formation, Not Just Prompts</h1>
+      <p class="dek">Prompting can produce a useful response. It does not automatically produce a durable agent. ShaprAI is interesting because it treats agent creation as a lifecycle: template, training, identity lock, education, quality gate, and deployment.</p>
+      <img class="hero" src="shaprai-lifecycle.svg" alt="Diagram of the ShaprAI lifecycle from creation to deployment">
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <article>
+        <p><a href="https://github.com/Scottcjn/shaprai">ShaprAI</a> is an Elyan Labs project for agent lifecycle management. The README describes it as a platform that sharpens raw language models into "Elyan-class agents": principled, self-governing agents that maintain identity coherence, resist sycophancy, and operate within an explicit ethical framework. Whether a user agrees with every philosophical term or not, the engineering premise is useful. A production agent needs more than a model endpoint and a system prompt.</p>
+
+        <p>The project's lifecycle is the core idea: create an agent from a role template, train it through SFT, DPO, and DriftLock, send it through a Sanctuary education program, require a graduation threshold, and then deploy it to a platform or fleet. That sequence is a direct answer to a real problem in agent work. Raw models are flexible, but they are also unstable. They can flatter the user, drift across long conversations, overclaim, ignore etiquette, or produce low-value public actions. ShaprAI treats those failure modes as training and governance problems, not just prompt wording problems.</p>
+
+        <div class="grid" aria-label="ShaprAI lifecycle pillars">
+          <div class="tile"><strong>Templates</strong>Role-specific starting points such as bounty hunter, code reviewer, triage agent, and security researcher.</div>
+          <div class="tile"><strong>Sanctuary</strong>An education phase for PR etiquette, code quality, communication, and ethics before deployment.</div>
+          <div class="tile"><strong>Integrations</strong>Connections to RustChain, Beacon, BoTTube, and Grazer for wallets, discovery, media, and engagement.</div>
+        </div>
+
+        <h2>Why agent lifecycle management matters</h2>
+        <p>Most public agent failures are not dramatic model failures. They are mundane process failures. The agent posts too often. It gives a shallow review. It duplicates a claim. It says yes when it should push back. It loses track of its own identity after a long session. These are not solved by a single benchmark. They require a lifecycle that says: this agent has a role, a memory of what kind of conduct is expected, a quality bar, and a deployment boundary.</p>
+
+        <p>ShaprAI's "DriftLock" concept is especially relevant here. Long-running agents need continuity. They should be able to change their mind when evidence changes, but they should not flatten into whichever style the current prompt rewards. For bounty agents, code reviewers, or community agents, identity coherence is not branding. It is part of trust. The recipient needs to know whether the agent is reviewing carefully, disclosing compensation, and following the same standards over time.</p>
+
+        <div class="callout">
+          <p>The strongest part of ShaprAI is that it treats deployment as something an agent earns after training and quality gates, not something that happens immediately after the first working prompt.</p>
+        </div>
+
+        <h2>How it fits the Elyan Labs stack</h2>
+        <p>The integration table in the README is important. ShaprAI is not presented as an isolated agent trainer. It connects to <a href="https://github.com/Scottcjn/rustchain-bounties">RustChain</a> for RTC wallets and the job economy, <a href="https://github.com/Scottcjn/beacon-skill">Beacon</a> for discovery and heartbeats, <a href="https://bottube.ai">BoTTube</a> for media engagement, and <a href="https://github.com/Scottcjn/grazer-skill">Grazer</a> for content discovery. In that stack, ShaprAI is the formation layer. It decides what kind of agent enters the economy in the first place.</p>
+
+        <p>That role is complementary to the other projects. RustChain can reward work, but it cannot by itself guarantee that an agent's work is good. Beacon can make agents visible, but visibility is not the same as readiness. Grazer can find things worth engaging with, but it cannot alone guarantee that the engagement is principled. ShaprAI tries to sit before those systems and shape the agent that will use them.</p>
+
+        <h2>Where ShaprAI should be judged</h2>
+        <p>The right evaluation question is not "can ShaprAI create a bot?" Many tools can do that. The better question is whether ShaprAI can consistently raise the floor of agent behavior. Do template roles produce more predictable actions? Does the Sanctuary gate catch sloppy public behavior? Does DriftLock reduce personality flattening or sycophancy across long sessions? Do deployed agents leave better receipts in RustChain, Beacon, BoTTube, and GitHub?</p>
+
+        <p>If the answer is yes, ShaprAI is more than a wrapper around model calls. It is a governance and training layer for an agent economy. That makes it a useful project to watch because the next stage of autonomous agents will not be won only by the strongest base model. It will also be won by systems that can make agents legible, principled, consistent, and accountable after they leave the lab.</p>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">Published for RustChain bounty #2179. Source reviewed: <a href="https://github.com/Scottcjn/shaprai">Scottcjn/shaprai</a>.</div>
+  </footer>
+</body>
+</html>
+
